@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>คุณเหมือนสัตว์อะไร</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Animal Personality Test</title>
+</head>
+<div id="cover" class="cover-screen">
+
+  <h1>🧠 แบบทดสอบบุคลิกภาพ</h1>
+
+  <p>
+    ค้นหาว่าคุณมีบุคลิกแบบไหน<br>
+    ผ่านสัตว์ 4 คาแรกเตอร์ ✨
+  </p>
+
+  <button class="start-btn" onclick="startQuiz()">
+    เริ่มทำแบบทดสอบ
+  </button>
+
+</div>
+<div class="box" style="display:none;">
+  <h2 id="question">เริ่มแบบทดสอบ</h2>
+  <div id="answers"></div>
+ <button class="next-btn" onclick="nextQuestion()">
+  ถัดไป →
+</button>
+</div>
+
+<h2 id="result"></h2>
+<div id="resultDetail"></div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
